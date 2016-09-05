@@ -44,10 +44,11 @@
             </div>
 
             <div class="collapse navbar-collapse" id="app-navbar-collapse">
-                <!--eLeft Side Of Navbar -->
+                <!--Left Side Of Navbar -->
                 <ul class="nav navbar-nav">
                     @if (Auth::check())
                         <li><a href="{{ url('/home') }}">Dashboard</a></li>
+                        <li><a href="{{ route('authors.index') }}">Penulis</a></li>
                     @endif
                 </ul>
 
