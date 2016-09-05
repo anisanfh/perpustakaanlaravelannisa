@@ -84,7 +84,7 @@
     @yield('content')
 
     <!-- Scripts -->
-    <script src="/js/jquery-3.1.min.js"></script>
+    <script src="/js/jquery-3.1.0.min.js"></script>
     <script src="/js/bootstrap.min.js"></script>
     <script src="/js/app.js"></script>
     @yield('scripts')
