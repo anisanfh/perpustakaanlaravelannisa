@@ -75,4 +75,8 @@ class RegisterController extends Controller
 
         return $user;
     }
+
+    public function verify(Request $request, $token)
+    {
+    }
 }
