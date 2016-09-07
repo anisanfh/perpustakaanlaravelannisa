@@ -68,4 +68,11 @@ class User extends Authenticatable
             $m->to($user->email, $user->name)->subject('Verifikasi Akun Larapus');
         });
     }
+
+    public function verify()
+    {
+        $this->is_verified = 1;
+        $this->verification_token = null;
+        $this->save();
+    }
 }
