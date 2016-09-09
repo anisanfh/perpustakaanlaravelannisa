@@ -12,6 +12,7 @@ use Yajra\Datatables\Facades\Datatables;
 use App\Http\Requests\StoreMemberRequest;
 use Illuminate\Support\Facades\Session;
 use Illuminate\Support\Facades\Mail;
+use App\Http\Requests\UpdateMemberRequest;
 
 class MembersController extends Controller
 {
@@ -24,21 +25,21 @@ class MembersController extends Controller
     {
         if ($request->ajax()) {
             $members = Role::where('name', 'member')->first()->users;
-	    return Datatables::of($members)
-		->addColumn('action', function($member){
-		    return view('datatable._action', [
-			'model'           => $member,
-			'form_url'        => route('members.destroy', $member->id),
-			'edit_url' => route('members.edit', $member->id),
-			'confirm_message' => 'Yakin mau menghapus ' . $member->name . '?'
-		    ]);
-		})->make(true);
+            return Datatables::of($members)
+                ->addColumn('action', function($member){
+                    return view('datatable._action', [
+                        'model'           => $member,
+                        'form_url'        => route('members.destroy', $member->id),
+                        'edit_url' => route('members.edit', $member->id),
+                        'confirm_message' => 'Yakin mau menghapus ' . $member->name . '?'
+                    ]);
+                })->make(true);
         }
 
         $html = $htmlBuilder
             ->addColumn(['data' => 'name', 'name'=>'name', 'title'=>'Nama'])
-	    ->addColumn(['data' => 'email', 'name'=>'email', 'title'=>'Email'])
-	    ->addColumn(['data' => 'action', 'name'=>'action', 'title'=>'', 'orderable'=>false, 'searchable'=>false]);
+            ->addColumn(['data' => 'email', 'name'=>'email', 'title'=>'Email'])
+            ->addColumn(['data' => 'action', 'name'=>'action', 'title'=>'', 'orderable'=>false, 'searchable'=>false]);
 
         return view('members.index', compact('html'));
     }
@@ -80,11 +81,11 @@ class MembersController extends Controller
 
         Session::flash("flash_notification", [
             "level"   => "success",
-            "message" => "Berhasil menyimpan member dengan email " . 
+            "message" => "Berhasil menyimpan member dengan email " .
             "<strong>" . $data['email'] . "</strong>" .
             " dan password <strong>" . $password . "</strong>."
         ]);
-        
+
         return redirect()->route('members.index');
     }
 
@@ -107,7 +108,8 @@ class MembersController extends Controller
      */
     public function edit($id)
     {
-        //
+        $member = User::find($id);
+        return view('members.edit')->with(compact('member'));
     }
 
     /**
@@ -117,9 +119,16 @@ class MembersController extends Controller
      * @param  int  $id
      * @return \Illuminate\Http\Response
      */
-    public function update(Request $request, $id)
+    public function update(UpdateMemberRequest $request, $id)
     {
-        //
+        $member = User::find($id);
+        $member->update($request->only('name','email'));
+        Session::flash("flash_notification", [
+            "level"=>"success",
+            "message"=>"Berhasil menyimpan $member->name"
+        ]);
+
+        return redirect()->route('members.index');
     }
 
     /**
