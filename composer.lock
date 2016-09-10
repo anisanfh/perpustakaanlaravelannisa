@@ -4,8 +4,8 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#composer-lock-the-lock-file",
         "This file is @generated automatically"
     ],
-    "hash": "c56b811acecf65bed9b7d72f251fdf79",
-    "content-hash": "714b6aaee8c5384e8e329b83c2fd8bec",
+    "hash": "8457a15babe5ac6289aa7f663f541c5f",
+    "content-hash": "1b39d7a74c2f812a2b6ecbe0c84e33ed",
     "packages": [
         {
             "name": "anhskohbo/no-captcha",
