@@ -29,16 +29,24 @@ Route::group(['prefix'=>'admin', 'middleware'=>['auth', 'role:admin']], function
   Route::resource('books', 'BooksController');
   Route::resource('members', 'MembersController');
   Route::get('statistics', [
-    'as'=>'statistics.index',
-    'uses'=>'StatisticsController@index'
+    'as'   => 'statistics.index',
+    'uses' => 'StatisticsController@index'
   ]);
   Route::get('export/books', [
-    'as'=>'export.books',
-    'uses'=>'BooksController@export'
+    'as'   => 'export.books',
+    'uses' => 'BooksController@export'
   ]);
   Route::post('export/books', [
-    'as'=>'export.books.post',
-    'uses'=>'BooksController@exportPost'
+    'as'   => 'export.books.post',
+    'uses' => 'BooksController@exportPost'
+  ]);
+  Route::get('template/books', [
+    'as'   => 'template.books',
+    'uses' => 'BooksController@generateExcelTemplate'
+  ]);
+  Route::post('import/books', [
+    'as'   => 'import.books',
+    'uses' => 'BooksController@importExcel'
   ]);
 });
 
