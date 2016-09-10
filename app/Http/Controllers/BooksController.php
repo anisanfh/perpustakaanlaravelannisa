@@ -180,11 +180,14 @@ class BooksController extends Controller
      * @param  int  $id
      * @return \Illuminate\Http\Response
      */
-    public function destroy($id)
+    public function destroy(Request $request, $id)
     {
         $book = Book::find($id);
         $cover = $book->cover;
         if(!$book->delete()) return redirect()->back();
+
+        // handle hapus buku via ajax
+        if ($request->ajax()) return response()->json(['id' => $id]);
 
         // hapus cover lama, jika ada
         if ($cover) {
@@ -397,7 +400,7 @@ class BooksController extends Controller
             "message" => "Berhasil mengimport " . $books->count() . " buku."
         ]);
 
-        // Tampilkan index buku
-        return redirect()->route('books.index');
+        // Tampilkan halaman review buku
+        return view('books.import-review')->with(compact('books'));
     }
 }
