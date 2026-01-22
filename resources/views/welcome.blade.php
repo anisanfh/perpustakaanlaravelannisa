@@ -7,10 +7,10 @@
             <div class="panel panel-default">
                 <div class="panel-heading">Halo</div>
                 <div class="panel-body">
-                    Selamat datang di Larapus
+                    Selamat datang di Sistem Perpustakaan
                 </div>
             </div>
         </div>
-    </div>
+    </div> 
 </div>
 @endsection

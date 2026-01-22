@@ -14,7 +14,7 @@
             <h2 class="panel-title">Ubah Penulis</h2>
           </div>
 
-          <div class="panel-body">
+          <div class="panel-body"> 
             {!! Form::model($author, ['url' => route('authors.update', $author->id),
               'method'=>'put', 'class'=>'form-horizontal']) !!}
             @include('authors._form')

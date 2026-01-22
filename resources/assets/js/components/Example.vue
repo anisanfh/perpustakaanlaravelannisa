@@ -15,7 +15,7 @@
 </template>
 
 <script>
-    export default {
+    export default { 
         ready() {
             console.log('Component ready.')
         }

@@ -14,7 +14,7 @@
                 "type": "git",
                 "url": "https://github.com/anhskohbo/no-captcha.git",
                 "reference": "07fd1583feae651c4db3652719f2d46fa23c4fd4"
-            },
+            }, 
             "dist": {
                 "type": "zip",
                 "url": "https://api.github.com/repos/anhskohbo/no-captcha/zipball/07fd1583feae651c4db3652719f2d46fa23c4fd4",

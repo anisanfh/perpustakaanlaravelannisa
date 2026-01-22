@@ -15,7 +15,7 @@ class SettingsController extends Controller
         $this->middleware('auth');
     }
 
-    public function profile()
+    public function profile() 
     {
         return view('settings.profile');
     }

@@ -4,7 +4,7 @@ $(document).ready(function () {
     var $el = $(this)
     var text = $el.data('confirm') ? $el.data('confirm') : 'Anda yakin melakukan tindakan ini?'
     var c = confirm(text);
-    return c;
+    return c; 
   });
 
   // add selectize to select element

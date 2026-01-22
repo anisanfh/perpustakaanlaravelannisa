@@ -18,7 +18,7 @@ padding:0 !important;
 line-height: 1.45;
 font-family: Garamond,"Times New Roman", serif;
 color: #000;
-background: none;
+background: none; 
 font-size: 14pt; }
 
 /* Headings */

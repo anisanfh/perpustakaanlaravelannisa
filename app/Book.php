@@ -17,7 +17,7 @@ class Book extends Model
         {
             if ($book->amount < $book->borrowed) {
                 Session::flash("flash_notification", [
-                    "level"=>"danger",
+                    "level"=>"danger", 
                     "message"=>"Jumlah buku $book->title harus >= " . $book->borrowed
                 ]);
                 return false;

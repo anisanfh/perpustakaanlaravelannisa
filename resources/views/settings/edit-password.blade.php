@@ -13,7 +13,7 @@
             <h2 class="panel-title">Ubah Password</h2>
           </div>
 
-          <div class="panel-body">
+          <div class="panel-body"> 
             {!! Form::open(['url' => url('/settings/password'),
             'method' => 'post', 'class'=>'form-horizontal']) !!}
             <div class="form-group{{ $errors->has('password') ? ' has-error' : '' }}">

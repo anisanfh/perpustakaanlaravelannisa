@@ -15,7 +15,7 @@ class Author extends Model
 
         self::deleting(function($author) {
             // mengecek apakah penulis masih punya buku
-            if ($author->books->count() > 0) {
+            if ($author->books->count() > 0) { 
                 // menyiapkan pesan error
                 $html = 'Penulis tidak bisa dihapus karena masih memiliki buku : ';
                 $html .= '<ul>';

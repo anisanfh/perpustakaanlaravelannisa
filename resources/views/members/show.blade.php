@@ -12,7 +12,7 @@
         <div class="panel panel-default">
           <div class="panel-heading">
             <h2 class="panel-title">Detail {{ $member->name }}</h2>
-          </div>
+          </div> 
 
           <div class="panel-body">
             <p>Buku yang sedang dipinjam:</p>

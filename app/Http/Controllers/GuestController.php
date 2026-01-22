@@ -8,7 +8,7 @@ use App\Http\Requests;
 use Yajra\Datatables\Html\Builder;
 use Yajra\Datatables\Datatables;
 use App\Book;
-use Laratrust\LaratrustFacade as Laratrust;
+use Laratrust\LaratrustFacade as Laratrust; 
 
 class GuestController extends Controller
 {

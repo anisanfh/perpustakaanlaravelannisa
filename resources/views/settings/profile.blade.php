@@ -14,7 +14,7 @@
           </div>
 
           <div class="panel-body">
-            <table class="table">
+            <table class="table"> 
               <tbody>
                 <tr>
                   <td class="text-muted">Nama</td>

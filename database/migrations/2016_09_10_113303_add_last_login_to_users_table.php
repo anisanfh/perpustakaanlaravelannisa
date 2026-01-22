@@ -15,7 +15,7 @@ class AddLastLoginToUsersTable extends Migration
     {
         Schema::table('users', function (Blueprint $table) {
             $table->timestamp('last_login')->after('remember_token')->nullable();
-        });
+        }); 
     }
 
     /**

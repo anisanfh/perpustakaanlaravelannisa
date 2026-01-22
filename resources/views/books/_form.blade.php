@@ -14,7 +14,7 @@
   'placeholder' => 'Pilih Penulis']) !!}
     {!! $errors->first('author_id', '<p class="help-block">:message</p>') !!}
   </div>
-</div>
+</div> 
 
 <div class="form-group{{ $errors->has('amount') ? ' has-error' : '' }}">
   {!! Form::label('amount', 'Jumlah', ['class'=>'col-md-2 control-label']) !!}

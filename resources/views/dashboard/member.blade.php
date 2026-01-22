@@ -10,9 +10,9 @@
           </div>
 
           <div class="panel-body">
-            Selamat datang di Larapus.
+            Selamat datang di Sistem Perpustakaan.
             <table class="table">
-                <tbody>
+                <tbody> 
                     <tr>
                         <td class="text-muted">Buku dipinjam</td>
                         <td>

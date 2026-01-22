@@ -8,7 +8,7 @@ class UpdateBookRequest extends StoreBookRequest
     {
         $rules = parent::rules();
         $rules['title'] = 'required|unique:books,title,' . $this->route('book');
-        return $rules;
+        return $rules; 
     }
 }
 

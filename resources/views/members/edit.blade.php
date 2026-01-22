@@ -12,7 +12,7 @@
         <div class="panel panel-default">
           <div class="panel-heading">
             <h2 class="panel-title">Ubah Member</h2>
-          </div>
+          </div> 
 
           <div class="panel-body">
             {!! Form::model($member, ['url' => route('members.update', $member->id),

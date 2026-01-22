@@ -16,7 +16,7 @@ return [
         ],
     ],
     'permissions_map' => [
-        'c' => 'create',
+        'c' => 'create', 
         'r' => 'read',
         'u' => 'update',
         'd' => 'delete'

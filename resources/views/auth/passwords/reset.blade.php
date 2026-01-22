@@ -9,7 +9,7 @@
 
                 <div class="panel-body">
                     {!! Form::open(['url'=>'/password/reset', 'class'=>'form-horizontal'])!!}
-
+ 
                     <input type="hidden" name="token" value="{{ $token }}">
 
                     <div class="form-group{{ $errors->has('email') ? ' has-error' : '' }}">

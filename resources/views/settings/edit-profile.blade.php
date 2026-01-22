@@ -13,7 +13,7 @@
             <h2 class="panel-title">Ubah Profil</h2>
           </div>
 
-          <div class="panel-body">
+          <div class="panel-body"> 
             {!! Form::model(auth()->user(), ['url' => url('/settings/profile'),
             'method' => 'post', 'class'=>'form-horizontal']) !!}
 

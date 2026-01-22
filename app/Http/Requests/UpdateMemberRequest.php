@@ -9,6 +9,6 @@ class UpdateMemberRequest extends StoreMemberRequest
         $rules = parent::rules();
         $rules['email'] = 'required|unique:users,email,' . $this->route('member');
         return $rules;
-    }
+    } 
 }
 

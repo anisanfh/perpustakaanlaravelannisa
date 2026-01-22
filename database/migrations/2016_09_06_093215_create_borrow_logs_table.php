@@ -18,7 +18,7 @@ class CreateBorrowLogsTable extends Migration
             $table->integer('book_id')->unsigned()->index();
             $table->foreign('book_id')->references('id')->on('books')
                 ->onDelete('cascade')
-                ->onUpdate('cascade');
+                ->onUpdate('cascade'); 
             $table->integer('user_id')->unsigned()->index();
             $table->foreign('user_id')->references('id')->on('users')
                 ->onDelete('cascade')

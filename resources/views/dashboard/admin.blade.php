@@ -10,8 +10,8 @@
           </div>
 
           <div class="panel-body">
-              Selamat datang di Menu Administrasi Larapus. Silahkan pilih menu administrasi yang diinginkan.
-              <hr>
+              Selamat datang di Menu Administrasi Sistem Perpustakaan. Silahkan pilih menu administrasi yang diinginkan.
+              <hr> 
               <h4>Statistik Penulis</h4>
               <canvas id="chartPenulis" width="400" height="150"></canvas>
           </div>

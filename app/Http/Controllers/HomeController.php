@@ -6,7 +6,7 @@ use Illuminate\Http\Request;
 use Laratrust\LaratrustFacade as Laratrust;
 use Illuminate\Support\Facades\Auth;
 use App\Author;
-
+ 
 class HomeController extends Controller
 {
     /**

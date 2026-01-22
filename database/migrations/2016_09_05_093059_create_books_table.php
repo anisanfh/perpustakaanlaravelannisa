@@ -16,7 +16,7 @@ class CreateBooksTable extends Migration
         Schema::create('books', function (Blueprint $table) {
             $table->increments('id');
             $table->string('title');
-            $table->integer('author_id')->unsigned();
+            $table->integer('author_id')->unsigned(); 
             $table->integer('amount')->unsigned();
             $table->string('cover')->nullable();
             $table->timestamps();

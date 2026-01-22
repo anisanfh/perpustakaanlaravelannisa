@@ -4,7 +4,7 @@ namespace App;
 
 use Laratrust\LaratrustPermission;
 
-class Permission extends LaratrustPermission
+class Permission extends LaratrustPermission 
 {
     //
 }

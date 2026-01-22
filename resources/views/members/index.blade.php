@@ -11,7 +11,7 @@
         <div class="panel panel-default">
           <div class="panel-heading">
             <h2 class="panel-title">Member</h2>
-          </div>
+          </div> 
 
           <div class="panel-body">
             <p> <a class="btn btn-primary" href="{{ url('/admin/members/create') }}">Tambah</a> </p>

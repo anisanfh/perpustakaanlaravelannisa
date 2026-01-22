@@ -13,7 +13,7 @@
       <div class="panel panel-default">
         <div class="panel-heading">
           <h2 class="panel-title">Review Buku</h2>
-        </div>
+        </div> 
 
         <div class="panel-body">
           <p> <a class="btn btn-success" href="{{ url('/admin/books')}}">Selesai</a> </p>

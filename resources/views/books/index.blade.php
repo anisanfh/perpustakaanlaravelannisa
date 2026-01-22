@@ -11,7 +11,7 @@
         <div class="panel panel-default">
           <div class="panel-heading">
             <h2 class="panel-title">Buku</h2>
-          </div>
+          </div> 
 
           <div class="panel-body">
             <p> 

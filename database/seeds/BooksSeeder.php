@@ -12,7 +12,7 @@ class BooksSeeder extends Seeder
      * Run the database seeds.
      *
      * @return void
-     */
+     */ 
     public function run()
     {
         // Sample penulis
@@ -21,13 +21,13 @@ class BooksSeeder extends Seeder
         $author3 = Author::create(['name'=>'Aam Amiruddin']);
 
         // Sample buku
-        $book1 = Book::create(['title'=>'Kupinang Engkau dengan Hamdalah',
+        $book1 = Book::create(['title'=>'Psychology of Money',
             'amount'=>3, 'author_id'=>$author1->id]);
-        $book2 = Book::create(['title'=>'Jalan Cinta Para Pejuang',
+        $book2 = Book::create(['title'=>'Secret of Divine Love',
             'amount'=>2, 'author_id'=>$author2->id]);
-        $book3 = Book::create(['title'=>'Membingkai Surga dalam Rumah Tangga',
+        $book3 = Book::create(['title'=>'Laut Bercerita',
             'amount'=>4, 'author_id'=>$author3->id]);
-        $book4 = Book::create(['title'=>'Cinta & Seks Rumah Tangga Muslim',
+        $book4 = Book::create(['title'=>'Hujan',
             'amount'=>3, 'author_id'=>$author3->id]);
 
         // Sample peminjaman buku
